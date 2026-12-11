@@ -44,4 +44,4 @@ python3 -m pip install lupa
 python3 -m unittest discover -s tests
 ```
 
-Free, with its code public, under the MIT licence.
+Free to use. The code is private; all rights reserved (see LICENSE).

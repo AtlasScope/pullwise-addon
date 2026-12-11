@@ -4,7 +4,7 @@
 ## Author: Pullwise
 ## Version: @project-version@
 ## SavedVariables: PullwiseDB
-## X-License: MIT
+## X-License: All Rights Reserved
 
 Route.lua
 Share.lua
